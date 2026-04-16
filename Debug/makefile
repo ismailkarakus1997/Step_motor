@@ -1,6 +1,6 @@
 ################################################################################
 # Automatically-generated file. Do not edit!
-# Toolchain: GNU Tools for STM32 (12.3.rel1)
+# Toolchain: GNU Tools for STM32 (11.3.rel1)
 ################################################################################
 
 -include ../makefile.init
@@ -60,8 +60,8 @@ all: main-build
 main-build: step.elf secondary-outputs
 
 # Tool invocations
-step.elf step.map: $(OBJS) $(USER_OBJS) C:\Users\isokr\STM32CubeIDE\workspace_1.15.1\step\STM32F446RETX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
-	arm-none-eabi-gcc -o "step.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m4 -T"C:\Users\isokr\STM32CubeIDE\workspace_1.15.1\step\STM32F446RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="step.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+step.elf step.map: $(OBJS) $(USER_OBJS) C:\Users\ibrahim.cakir\Desktop\step_motor\step_motor\STM32F446RETX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
+	arm-none-eabi-gcc -o "step.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m4 -T"C:\Users\ibrahim.cakir\Desktop\step_motor\step_motor\STM32F446RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="step.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
 	@echo 'Finished building target: $@'
 	@echo ' '
 
